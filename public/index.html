@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>The Alpha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>The Alpha</h1>
+  <a href="/auth/google" class="btn">Login with Google</a>
+</header>
+
+<section class="slider">
+  <div class="slide">Men Collection</div>
+  <div class="slide">Women Collection</div>
+  <div class="slide">Kids Collection</div>
+</section>
+
+<section>
+  <select id="sort">
+    <option value="">Sort</option>
+    <option value="low">Price Low-High</option>
+    <option value="high">Price High-Low</option>
+  </select>
+
+  <select id="size">
+    <option value="">Filter Size</option>
+    <option>S</option>
+    <option>M</option>
+    <option>L</option>
+    <option>XL</option>
+  </select>
+
+  <div id="products"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -6,34 +6,54 @@
 </head>
 <body>
 
-<header>
-  <h1>The Alpha</h1>
-  <a href="/auth/google" class="btn">Login with Google</a>
+<header class="navbar">
+  <h1 class="logo">THE ALPHA</h1>
+  <div>
+    <a href="/auth/google" class="btn">Login</a>
+  </div>
 </header>
 
-<section class="slider">
-  <div class="slide">Men Collection</div>
-  <div class="slide">Women Collection</div>
-  <div class="slide">Kids Collection</div>
+<!-- 🔥 Premium Slider -->
+<section class="hero">
+  <div class="slides">
+    <div class="slide active">MEN COLLECTION</div>
+    <div class="slide">WOMEN COLLECTION</div>
+    <div class="slide">KIDS COLLECTION</div>
+  </div>
 </section>
 
-<section>
+<!-- 🔥 Filters -->
+<section class="filters">
+  <select id="category">
+    <option value="">All Categories</option>
+    <option value="men">Men</option>
+    <option value="women">Women</option>
+    <option value="kids">Kids</option>
+  </select>
+
   <select id="sort">
-    <option value="">Sort</option>
+    <option value="">Sort By</option>
     <option value="low">Price Low-High</option>
     <option value="high">Price High-Low</option>
   </select>
 
   <select id="size">
-    <option value="">Filter Size</option>
+    <option value="">Size</option>
     <option>S</option>
     <option>M</option>
     <option>L</option>
     <option>XL</option>
   </select>
-
-  <div id="products"></div>
 </section>
+
+<!-- 🔥 Product Grid -->
+<section>
+  <div id="products" class="product-grid"></div>
+</section>
+
+<footer>
+  <p>© 2026 The Alpha. All Rights Reserved.</p>
+</footer>
 
 <script src="script.js"></script>
 </body>

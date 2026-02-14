@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Staff Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="padding:20px;">Staff Dashboard</h2>
+
+<div id="orders" style="padding:20px;"></div>
+
+<script>
+fetch("/orders")
+  .then(res=>res.json())
+  .then(data=>{
+    const container=document.getElementById("orders");
+    data.forEach(o=>{
+      container.innerHTML+=`
+        <div style="background:#1c1c1c;padding:10px;margin:10px 0;">
+          <p>Order ID: ${o.id}</p>
+          <p>Status: ${o.status}</p>
+        </div>
+      `;
+    });
+  });
+</script>
+
+</body>
+</html>

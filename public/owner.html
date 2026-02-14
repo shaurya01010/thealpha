@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Owner Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 style="padding:20px;">Owner Dashboard</h2>
+
+<div style="padding:20px;">
+  <form id="productForm" enctype="multipart/form-data">
+    <input name="name" placeholder="Product Name" required>
+    <input name="price" placeholder="Price" required>
+    <input name="category" placeholder="Category (men/women/kids)" required>
+    <input name="sizes" placeholder="Sizes (S,M,L,XL)" required>
+    <input type="file" name="images" multiple required>
+    <button type="submit">Add Product</button>
+  </form>
+</div>
+
+<script>
+document.getElementById("productForm").addEventListener("submit", async e=>{
+  e.preventDefault();
+  const formData = new FormData(e.target);
+  await fetch("/add-product", {
+    method: "POST",
+    body: formData
+  });
+  alert("Product Added");
+});
+</script>
+
+</body>
+</html>
